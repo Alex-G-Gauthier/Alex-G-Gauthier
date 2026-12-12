@@ -1,12 +1,12 @@
 <img width="494" height="486" alt="image" src="https://github.com/user-attachments/assets/420f422b-56df-4540-8f8e-615576655396" /># Hi, I'm Alex Gauthier 👋
 
 Physics undergraduate with a minor in mathematics at **California State University, San Bernardino**, working on
-**experimental quantum sensing and an optical neural network platform**. Cal-Bridge Undergraduate Scholar · Former APS Member · B.S. expected December 2027.
+**experimental quantum sensing and an optical neural network platform**. Cal-Bridge Undergraduate Scholar · SPS Member · B.S. expected December 2027.
 
 - 🔬 **Laboratory:** Pulsed & continuous wave optically detected magnetic resonance (ODMR) of NV centers in diamond, and a pump-probe
   spectroscopy platform for 2D material based optical neural networks (Kim's Club 2.0, CSUSB)
-- 💡 **Senior Thesis:** Entangled photon-pair generation by Type-I spontaneous parametric down-conversion (SPDC) in β-BBO,
-  with coincidence counting and g⁽²⁾(0) measurements
+- 💡 **Senior Thesis:** Searching for entangled photon pairs from Type-I spontaneous parametric down-conversion (SPDC) in β-BBO
+  with single-photon detectors and coincidence counting, and diagnosing the null result
 - 🐍 **Code:** Python for physical simulations and instrument data analysis (NumPy, SciPy, pandas, Matplotlib), LabVIEW for data acquisition & control, LaTeX for writings
 - 🎤 9 conference presentations, including the APS Global Physics Summit 2026
 
