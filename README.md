@@ -14,7 +14,6 @@ Physics undergraduate with a minor in mathematics at **California State Universi
 
 | Project | Description |
 |---|---|
-| [**Automated Oscilloscope DAQ**](https://github.com/Alex-G-Gauthier/Automated-Oscilloscope-DAQ) | Windows app for automated waveform collection from Keysight/Agilent InfiniiVision 6000-series oscilloscopes, with live coincidence/g⁽²⁾ analysis, an alignment monitor and Rb spectroscopy. Download it from the Releases page. |
 | [**SPDC Senior Thesis**](https://github.com/Alex-G-Gauthier/SPDC-Senior-Thesis) | Senior thesis (CSUSB): diagnosing a null result in Type-I SPDC. LaTeX source, figure scripts, data, acquisition and analysis code. |
 | [**Time-Dependent Schrödinger Equation**](https://github.com/Alex-G-Gauthier/Computational-Time-Dependent-Schrodinger-Equation) | Numerical Analysis of 1D Quantum Dynamics: Four tested solvers, analytic validations by human interpretations, 3 experiments. 1st place, hardest project, 2nd place, best presentation, Computational Physics class competition. |
 | [**Laser Characterizations**](https://github.com/Alex-G-Gauthier/Pump-Probe-Lasers-Characterizations) | Spatial, spectral, temporal, and power/energy analysis of the 532 nm continuous wave pump and 1064 nm pulsed probe lasers for pump-probe spectroscopy experiments. |
@@ -26,4 +25,4 @@ Physics undergraduate with a minor in mathematics at **California State Universi
 > **How I work:** The code in these repositories was written with AI coding assistance in Python. My part is the physical interpretation for a qualitative analysis,
 > the measurements, the choice of analyses, and checking every result against theory or the experimental data.
 
-📫 [LinkedIn](https://www.linkedin.com/in/Alex-G-Gauthier/) · alexgg27@outlook.com
+📫 [LinkedIn](https://www.linkedin.com/in/Alex-G-Gauthier/) · [ORCID](https://orcid.org/0009-0006-4937-6967) · alexgg27@outlook.com
