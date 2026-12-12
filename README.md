@@ -5,8 +5,8 @@ Physics undergraduate with a minor in mathematics at **California State Universi
 
 - 🔬 **Laboratory:** Pulsed & continuous wave optically detected magnetic resonance (ODMR) of NV centers in diamond, and a pump-probe
   spectroscopy platform for 2D material based optical neural networks (Kim's Club 2.0, CSUSB)
-- 💡 **Senior Thesis:** Entangled photon-pair generation by spontaneous parametric down conversion (SPDC) in
-  0.5% Mg:LiNbO₃ and periodically poled LiNbO₃, building toward coincidence counting and g⁽²⁾(0) measurements
+- 💡 **Senior Thesis:** Entangled photon-pair generation by Type-I spontaneous parametric down-conversion (SPDC) in β-BBO,
+  with coincidence counting and g⁽²⁾(0) measurements
 - 🐍 **Code:** Python for physical simulations and instrument data analysis (NumPy, SciPy, pandas, Matplotlib), LabVIEW for data acquisition & control, LaTeX for writings
 - 🎤 9 conference presentations, including the APS Global Physics Summit 2026
 
