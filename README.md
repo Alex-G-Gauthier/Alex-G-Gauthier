@@ -15,6 +15,7 @@ Physics undergraduate with a minor in mathematics at **California State Universi
 | Project | Description |
 |---|---|
 | [**SPDC Senior Thesis**](https://github.com/Alex-G-Gauthier/SPDC-Senior-Thesis) | Senior thesis (CSUSB): diagnosing a null result in Type-I SPDC. LaTeX source, figure scripts, data, acquisition and analysis code. |
+| [**Optical Neural Network Capstone**](https://github.com/Alex-G-Gauthier/Optical-Neural-Network-Capstone) | Built a pump-probe reflection microscope and searched for a pump-induced change in the 1064 nm reflectance of atomically thin MoSe₂. None was found: ΔR/R = (1.6 ± 2.5) × 10⁻⁵, 0.6σ from zero. Data, analysis notebook and figures; the report is in progress. |
 | [**Time-Dependent Schrödinger Equation**](https://github.com/Alex-G-Gauthier/Computational-Time-Dependent-Schrodinger-Equation) | Numerical Analysis of 1D Quantum Dynamics: Four tested solvers, analytic validations by human interpretations, 3 experiments. 1st place, hardest project, 2nd place, best presentation, Computational Physics class competition. |
 | [**Laser Characterizations**](https://github.com/Alex-G-Gauthier/Pump-Probe-Lasers-Characterizations) | Spatial, spectral, temporal, and power/energy analysis of the 532 nm continuous wave pump and 1064 nm pulsed probe lasers for pump-probe spectroscopy experiments. |
 
