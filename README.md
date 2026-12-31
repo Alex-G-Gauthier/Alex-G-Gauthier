@@ -8,7 +8,7 @@ Physics undergraduate with a minor in mathematics at **California State Universi
 - 💡 **Senior Thesis:** Searching for entangled photon pairs from Type-I spontaneous parametric down-conversion (SPDC) in β-BBO
   with single-photon detectors and coincidence counting, and diagnosing the null result
 - 🐍 **Code:** Python for physical simulations and instrument data analysis (NumPy, SciPy, pandas, Matplotlib), LabVIEW for data acquisition & control, LaTeX for writings
-- 🎤 9 conference presentations, including the APS Global Physics Summit 2026
+- 🎤 8 conference presentations, including the APS Global Physics Summit 2026
 
 ### Featured Projects
 
