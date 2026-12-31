@@ -1,4 +1,6 @@
-<img width="494" height="486" alt="image" src="https://github.com/user-attachments/assets/420f422b-56df-4540-8f8e-615576655396" /># Hi, I'm Alex Gauthier 👋
+<img width="494" height="486" alt="image" src="https://github.com/user-attachments/assets/420f422b-56df-4540-8f8e-615576655396" />
+
+# Hi, I'm Alex Gauthier 👋
 
 Physics undergraduate with a minor in mathematics at **California State University, San Bernardino**, working on
 **experimental quantum sensing and an optical neural network platform**. Cal-Bridge Undergraduate Scholar · SPS Member · B.S. expected December 2027.
